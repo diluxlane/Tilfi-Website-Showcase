@@ -2,6 +2,8 @@
 
 # TILFI
 
+Inspired by Gireesh Kumar Reddy.
+
 ### A world, woven.
 
 A luxury saree storefront concept adapted by Zyberlane.
@@ -73,7 +75,6 @@ through this showcase.
 
 ## Credits & Attribution
 
-- Original implementation: Gireesh Kumar Reddy, adapted with permission.
 - Adaptation and management: Zyberlane.
 - TILFI is an existing brand; this is an unofficial concept with AI-generated illustrative imagery.
 - Fonts and imagery remain subject to their original rights; no independent clearance is claimed.
